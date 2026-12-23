@@ -27,8 +27,9 @@ The analysis focuses on data cleaning, exploratory data analysis, and visualizat
 - Develop practical skills in Python-based data analysis
 
 ## Repository Contents
-- [Zomato EDA Project](./Zomato%20EDA%20project.ipynb) – Jupyter Notebook containing data cleaning, analysis, and visualizations
-- 
+- [Zomato EDA Project][View Jupyter Notebook](./Zomato%20EDA%20project.ipynb) – Jupyter Notebook containing data cleaning, analysis, and visualizations
+
+
 ## Skills Demonstrated
 Data Cleaning | Exploratory Data Analysis | Data Visualization | Python | Pandas | Seaborn | Matplotlib
 
