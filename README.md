@@ -38,4 +38,4 @@ Data Cleaning | Exploratory Data Analysis | Data Visualization | Python | Pandas
 ## Author
 Abhay Kirar
 
-Aspiring Data Analyst
+[GitHub Profile](https://github.com/Abhay-Kirar)
